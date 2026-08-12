@@ -236,6 +236,3 @@ This is where deeper RAG engineering starts — hybrid search, rerankers, query 
 
 **One-sentence definition:**
 > RAG is a retrieval architecture that prepares external knowledge for search, retrieves relevant evidence at query time, and supplies that evidence to an LLM for grounded generation.
-
----
-
